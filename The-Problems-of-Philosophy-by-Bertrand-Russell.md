@@ -1,0 +1,31 @@
+# THE PROBLEMS OF PHILOSOPHY BY BERTRAND RUSSELL
+
+- CHAPTER FIVE. KNOWLEDGE BY ACQUAINTANCE AND KNOWLEDGE BY DESCRIPTION
+- CHAPTER SIX. ON INDUCTION
+  - It must be known to us that the existence of some sort of thing, A, is a sign of the existence of some other sort of thing, B, either at the same time as A or at some earlier or later time, as, for example, thunder is a sign of the earlier existence of lightning.
+  - Experience has shown us that, hitherto, the frequent repetition of uniform succession or coexistence has been a cause of our expecting the same succession or coexistence on the next occasion.
+  - We know that all these rather crude expectations of uniformity are liable to be misleading. The man who has fed the chicken everyday throughout its life at last wrings its neck instead, showing that more refined views as to the uniformity of nature would have been useful to the chicken.
+  - We have therefore to distinguish the fact that past uniformities cause expectations as to the future, from the question whether there is any reasonable ground for giving weight to such expectations after the question of their validity has been raised.
+  - We have therefore still to seek for some principle which shall enable us to know that the future will follow the same laws as the past.
+  - It must be conceded, to begin with, that the fact that two things have been found often together and never apart does not, by itself, suffice to prove demonstratively that they will be found together in the next case we examine.
+  - The principle we are examining may be called the principle of induction, and its two parts may be stated as follows:
+    - (a) When a thing of a certain sort A has been found to be associated with a thing of a certain other sort B, and has never been found dissociated from a thing of the sort B, the greater the number of cases in which A and B have been associated the greater is the probability that they will be associated in a fresh case in which one of them is known to be present ;
+    - (b) Under the same circumstances, a sufficient number of cases of association will make the probability of a fresh association nearly a certainty, and will make it approach certainty without limit.
+  - As just stated, the principle applies only to the verification of our expectations in a single fresh instance. But we want also to know that there is a probability in favour of the general law that things of the sort A are always associated with things of the sort B, provided a sufficient number of cases of association are known, and no cases of failure of association are known.
+  - The fact, therefore, that things often fail to fulfil our expectations is no evidence that our expectations will not probably be fulfilled in a given case or a given class of cases. Thus our inductive principle is at any rate not capable of being disproved by an appeal to experience.
+    - The inductive principle, however, is equally incapable of being proved by an appeal to experience.
+  - All arguments which, on the basis of experience, argue as to the future or the unexperienced parts of the past or present, assume the inductive principle ; hence we can never use experience to prove the inductive principle without begging the question.
+- CHAPTER SEVEN. ON OUR KNOWLEDGE OF GENERAL PRINCIPLES
+  - We saw in the preceding chapter that the principle of induction, while necessary to the validity of all arguments based on experience, is itself not capable of being proved by experience, and yet is unhesitatingly believed by every one, at least in all its concrete applications.
+  - Suppose two men are discussing what day of the month it is.
+    - One of them says, "At least you will admit that if yesterday was the 15th to-day must be the 16th."
+      - "Yes," says the other, "I admit that."
+        - "And you know," the first continues, "that yesterday was the 15th, because you dined with Jones, and your diary will tell you that was on the 15th."
+          - "Yes," says the second ; "therefore to-day is the 16th."
+  - They are as follows :
+    - (1) The law of identity : "Whatever is, is."
+    - (2) The law of contradiction : "Nothing can both be and not be."
+    - (3) The law of excluded middle : "Everything must either be or not be."
+  - These three laws are samples of self-evident logical principles, but are not really more fundamental or more self-evident than, various other similar principles : for instance, the one we considered just now, which states that what follows from a true premiss is true.
+  - In addition to the logical principles which enable us to prove from a given premiss that something is certainly true, there are other logical principles which enable us to prove, from a given premiss, that there is a greater or less probability that something is true. An example of such principles--perhaps the most important example--is the inductive principle, which we considered in the preceding chapter.
+- CHAPTER EIGHT. HOW A PRIORI KNOWLEDGE IS POSSIBLE
